@@ -1259,7 +1259,8 @@
       },
       "rarity": "☆6",
       "modules": {
-        "X": true
+        "X": true,
+        "Y": true
       }
     },
     "NM06": {
@@ -1338,6 +1339,7 @@
       },
       "rarity": "☆6",
       "modules": {
+        "X": true,
         "Y": true
       }
     },
@@ -1658,6 +1660,17 @@
         "ja": "チリトーリヤ",
         "en": "Territoriya",
         "ch": "国度"
+      },
+      "rarity": "☆6",
+      "modules": {
+        "X": true
+      }
+    },
+    "VC30": {
+      "name": {
+        "ja": "モーフィアス",
+        "en": "Morpheus",
+        "ch": "莫菲丝"
       },
       "rarity": "☆6",
       "modules": {
@@ -3879,6 +3892,26 @@
         "ja": "カレイド",
         "en": "Caleido",
         "ch": "镜匠"
+      },
+      "rarity": "☆5",
+      "modules": {
+        "X": true
+      }
+    },
+    "VC31": {
+      "name": {
+        "ja": "ローランド",
+        "en": "Roland",
+        "ch": "罗兰"
+      },
+      "rarity": "☆5",
+      "modules": {}
+    },
+    "VC32": {
+      "name": {
+        "ja": "リネイチャー",
+        "en": "Renature",
+        "ch": "初旬"
       },
       "rarity": "☆5",
       "modules": {

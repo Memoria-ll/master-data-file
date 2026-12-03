@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "releaseId": "2d118a9926dcc17f5bfd7a8fe3bb4c2a3327a939529ccd9b63b66683372fc526",
+  "releaseId": "ae038077f188a9ae6110626524d7a702743528b34a7a5ef6cfc7093c87d9fffd",
   "files": {
     "operator": {
-      "path": "https://data.memoria-ll.link/arknights-data/master/operator_master_data_20261115_0953_7092d4d1.json",
-      "sha256": "7092d4d14788ee20aefdf9881a1aba1a557db8b99625b0b9faf28f9c444ed0fc",
-      "size": 1057528,
+      "path": "https://data.memoria-ll.link/arknights-data/master/operator_master_data_20261203_2352_766c9be8.json",
+      "sha256": "766c9be8ca9109d4d9d21442fe378d99f379e04ae5274ed0a123b31b49d3adfb",
+      "size": 1064941,
       "required": true
     },
     "material": {
@@ -15,9 +15,9 @@
       "required": true
     },
     "gamedata": {
-      "path": "https://data.memoria-ll.link/arknights-data/master/game_data_master_20261115_0953_08b6fe61.json",
-      "sha256": "08b6fe6191514413823f0133adeec5c3fbc679c1f95f6b8ab385e259129ad8ea",
-      "size": 33458,
+      "path": "https://data.memoria-ll.link/arknights-data/master/game_data_master_20261203_2352_848a2685.json",
+      "sha256": "848a268522fe5d27f4023f8f465d39ba0e005deb10425b7b86a220a83d3fa51f",
+      "size": 33608,
       "required": true
     }
   }

@@ -572,8 +572,8 @@
       "stageId": "act50side",
       "id": "TD",
       "name": {
-        "ja": "",
-        "en": "",
+        "ja": "泡影を穿つ碧雷",
+        "en": "Thunder in the Azure Dream",
         "ch": "泡影苍霆"
       }
     },
@@ -581,9 +581,18 @@
       "stageId": "act51side",
       "id": "PA",
       "name": {
+        "ja": "人々、我々",
+        "en": "People, A People!",
+        "ch": "人们，我们"
+      }
+    },
+    {
+      "stageId": "act52side",
+      "id": "YW",
+      "name": {
         "ja": "",
         "en": "",
-        "ch": "人们，我们"
+        "ch": "昨日海"
       }
     },
     {
@@ -602,6 +611,24 @@
         "ja": "",
         "en": "",
         "ch": "月行水上"
+      }
+    },
+    {
+      "stageId": "act55side",
+      "id": "TL",
+      "name": {
+        "ja": "",
+        "en": "",
+        "ch": "时间啊，向前！"
+      }
+    },
+    {
+      "stageId": "act56side",
+      "id": "DS",
+      "name": {
+        "ja": "",
+        "en": "",
+        "ch": "星星不愿入睡"
       }
     },
     {
@@ -967,15 +994,6 @@
     {
       "stageId": "tough_14",
       "id": "H14",
-      "name": {
-        "ja": "",
-        "en": "",
-        "ch": ""
-      }
-    },
-    {
-      "stageId": "act52side",
-      "id": "",
       "name": {
         "ja": "",
         "en": "",
